@@ -8,4 +8,4 @@ Welcome to the final30passionproj wiki!
 <li>movement system</li>
 <li>working inventory/menu system</li>
 
-###credit to "OttoBotCode" On youtube with "Programming a Snake Game in C# - Full Guide" for grid system movement and importing assets
+### credit to "OttoBotCode" On youtube with "Programming a Snake Game in C# - Full Guide" for grid system movement and importing assets
