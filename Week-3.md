@@ -1,6 +1,5 @@
 What we want to do / finish at least
 
-<li> pixel game art finished </li>
-<li>map/ movement</li>
+<li>Collision</li>
+<li>Blocks to collide with (the level itself)</li>
 
-<li> if possible, the combat system </li>
