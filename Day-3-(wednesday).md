@@ -5,4 +5,4 @@
 
 
 ---
-<li> If there is extra time, better art and music</li>
+<li> If there is extra time, better art and music and sound efects</li>
