@@ -7,3 +7,7 @@ Welcome to the final30passionproj wiki!
 <li> some difficulty (ways to fail before reaching the “goal”)</li>
 
 
+
+
+
+###credit to Codemonkey - "Parallax Infinite Scrolling Background in Unity" for the background code
