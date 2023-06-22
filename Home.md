@@ -11,3 +11,5 @@ Welcome to the final30passionproj wiki!
 
 
 ### credit to "bblakeyyy" - "How to make a 2D Platformer - Unity Crash Course" (youtube video) for character/camera movement and collision.
+
+###Credit to "bblakeyyy"- "How to Kill and Respawn Player - Unity Tutorial" (Youtube video), sets character
