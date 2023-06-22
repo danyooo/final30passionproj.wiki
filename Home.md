@@ -10,4 +10,4 @@ Welcome to the final30passionproj wiki!
 
 
 
-### credit to Codemonkey - "Parallax Infinite Scrolling Background in Unity" for the background code
+### credit to "bblakeyyy" - "How to make a 2D Platformer - Unity Crash Course" (youtube video) for character/camera movement and collision.
